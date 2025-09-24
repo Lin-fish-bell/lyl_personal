@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>移动端应用 - 作品详情</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="detail.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span>作品集</span>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">首页</a>
+                <a href="portfolio.html" class="nav-link">作品集</a>
+                <a href="teaching.html" class="nav-link">教学设计</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主要内容 -->
+    <main class="main-content">
+        <!-- 返回按钮 -->
+        <div class="back-button">
+            <a href="portfolio.html" class="back-link">
+                <span class="back-icon">←</span>
+                <span>返回作品集</span>
+            </a>
+        </div>
+
+        <!-- 作品头部 -->
+        <section class="project-header">
+            <div class="header-content">
+                <div class="project-badge">📱 移动应用</div>
+                <h1 class="project-title">移动端应用</h1>
+                <p class="project-subtitle">PWA应用，提供原生应用体验</p>
+                <div class="project-meta">
+                    <span class="meta-item">
+                        <span class="meta-icon">📅</span>
+                        <span>2024年5月</span>
+                    </span>
+                    <span class="meta-item">
+                        <span class="meta-icon">⏱️</span>
+                        <span>2个月开发</span>
+                    </span>
+                    <span class="meta-item">
+                        <span class="meta-icon">📱</span>
+                        <span>PWA技术</span>
+                    </span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 演示视频 -->
+        <section class="demo-section">
+            <div class="demo-container">
+                <h2 class="section-title">应用演示</h2>
+                <div class="video-container">
+                    <div class="video-placeholder">
+                        <div class="play-button">
+                            <span class="play-icon">▶</span>
+                        </div>
+                        <div class="video-overlay">
+                            <p class="video-text">点击播放应用演示</p>
+                        </div>
+                    </div>
+                </div>
+                <p class="video-description">展示应用的界面设计、功能特性和用户体验</p>
+            </div>
+        </section>
+
+        <!-- 项目介绍 -->
+        <section class="project-info">
+            <div class="info-container">
+                <h2 class="section-title">项目介绍</h2>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h3 class="info-title">🎯 项目目标</h3>
+                        <p class="info-text">开发一个功能完整的PWA应用，提供接近原生应用的性能和用户体验。</p>
+                    </div>
+                    <div class="info-card">
+                        <h3 class="info-title">💡 核心功能</h3>
+                        <ul class="info-list">
+                            <li>离线功能支持</li>
+                            <li>推送通知</li>
+                            <li>应用安装</li>
+                            <li>响应式设计</li>
+                            <li>数据同步</li>
+                            <li>性能优化</li>
+                        </ul>
+                    </div>
+                    <div class="info-card">
+                        <h3 class="info-title">🛠️ 技术栈</h3>
+                        <div class="tech-tags">
+                            <span class="tech-tag">PWA</span>
+                            <span class="tech-tag">Service Worker</span>
+                            <span class="tech-tag">Web App Manifest</span>
+                            <span class="tech-tag">IndexedDB</span>
+                            <span class="tech-tag">Push API</span>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <h3 class="info-title">📱 移动优化</h3>
+                        <p class="info-text">专为移动设备优化，支持触摸操作和手势交互。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 项目亮点 -->
+        <section class="highlights-section">
+            <div class="highlights-container">
+                <h2 class="section-title">项目亮点</h2>
+                <div class="highlights-grid">
+                    <div class="highlight-item">
+                        <div class="highlight-icon">⚡</div>
+                        <h3 class="highlight-title">快速加载</h3>
+                        <p class="highlight-text">优化的加载策略，首次访问时间控制在2秒内</p>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-icon">📱</div>
+                        <h3 class="highlight-title">原生体验</h3>
+                        <p class="highlight-text">接近原生应用的交互体验和性能表现</p>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-icon">🔔</div>
+                        <h3 class="highlight-title">智能通知</h3>
+                        <p class="highlight-text">支持推送通知，及时提醒用户重要信息</p>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-icon">💾</div>
+                        <h3 class="highlight-title">离线支持</h3>
+                        <p class="highlight-text">完善的离线功能，无网络时也能正常使用</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 访问链接 -->
+        <section class="links-section">
+            <div class="links-container">
+                <h2 class="section-title">访问链接</h2>
+                <div class="link-buttons">
+                    <a href="#" class="link-btn primary">
+                        <span class="btn-icon">📱</span>
+                        <span>安装应用</span>
+                    </a>
+                    <a href="#" class="link-btn secondary">
+                        <span class="btn-icon">📁</span>
+                        <span>源码下载</span>
+                    </a>
+                    <a href="#" class="link-btn tertiary">
+                        <span class="btn-icon">📖</span>
+                        <span>技术文档</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 相关作品 -->
+        <section class="related-section">
+            <div class="related-container">
+                <h2 class="section-title">相关作品</h2>
+                <div class="related-grid">
+                    <a href="competition.html" class="related-card">
+                        <div class="related-image">
+                            <div class="related-placeholder web-placeholder">
+                                <span class="related-icon">🏆</span>
+                            </div>
+                        </div>
+                        <div class="related-content">
+                            <h3 class="related-title">比赛网站</h3>
+                            <p class="related-desc">响应式竞赛平台</p>
+                        </div>
+                    </a>
+                    <a href="data-viz.html" class="related-card">
+                        <div class="related-image">
+                            <div class="related-placeholder data-placeholder">
+                                <span class="related-icon">📊</span>
+                            </div>
+                        </div>
+                        <div class="related-content">
+                            <h3 class="related-title">数据可视化</h3>
+                            <p class="related-desc">交互式图表展示</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 返回顶部按钮 -->
+    <button class="back-to-top" id="backToTop">
+        <span>↑</span>
+    </button>
+
+    <script src="script.js"></script>
+    <script src="detail.js"></script>
+</body>
+</html>

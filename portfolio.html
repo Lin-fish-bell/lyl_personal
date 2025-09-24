@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>作品集 - 个人作品展示</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="portfolio.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span>作品集</span>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">首页</a>
+                <a href="portfolio.html" class="nav-link active">作品集</a>
+                <a href="teaching.html" class="nav-link">教学设计</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主要内容 -->
+    <main class="main-content">
+        <!-- 作品集头部 -->
+        <section class="portfolio-header">
+            <div class="header-content">
+                <h1 class="page-title">我的作品集</h1>
+                <p class="page-subtitle">精选项目展示，展现技术与创意</p>
+            </div>
+        </section>
+
+        <!-- 分类筛选 -->
+        <section class="filter-section">
+            <div class="filter-container">
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <button class="filter-btn" data-filter="web">网站开发</button>
+                <button class="filter-btn" data-filter="game">游戏项目</button>
+                <button class="filter-btn" data-filter="ai">AI应用</button>
+                <button class="filter-btn" data-filter="video">视频制作</button>
+            </div>
+        </section>
+
+        <!-- 作品展示 -->
+        <section class="portfolio-grid">
+            <!-- 比赛网站 -->
+            <div class="portfolio-card" data-category="web">
+                <div class="card-image">
+                    <div class="image-placeholder web-placeholder">
+                        <span class="placeholder-icon">🏆</span>
+                    </div>
+                    <div class="card-overlay">
+                        <a href="competition.html" class="view-btn">查看详情</a>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">比赛网站</h3>
+                    <p class="card-description">响应式竞赛平台，支持多端访问</p>
+                    <div class="card-tags">
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 贪吃蛇游戏 -->
+            <div class="portfolio-card" data-category="game">
+                <div class="card-image">
+                    <div class="image-placeholder game-placeholder">
+                        <span class="placeholder-icon">🐍</span>
+                    </div>
+                    <div class="card-overlay">
+                        <a href="snake.html" class="view-btn">查看详情</a>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">贪吃蛇游戏</h3>
+                    <p class="card-description">经典游戏重制，支持触摸操作</p>
+                    <div class="card-tags">
+                        <span class="tag">Canvas</span>
+                        <span class="tag">游戏开发</span>
+                        <span class="tag">移动端</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI Agent -->
+            <div class="portfolio-card" data-category="ai">
+                <div class="card-image">
+                    <div class="image-placeholder ai-placeholder">
+                        <span class="placeholder-icon">🤖</span>
+                    </div>
+                    <div class="card-overlay">
+                        <a href="ai-agent.html" class="view-btn">查看详情</a>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">AI智能助手</h3>
+                    <p class="card-description">智能对话系统，自然语言处理</p>
+                    <div class="card-tags">
+                        <span class="tag">AI</span>
+                        <span class="tag">NLP</span>
+                        <span class="tag">Python</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 微课视频 -->
+            <div class="portfolio-card" data-category="video">
+                <div class="card-image">
+                    <div class="image-placeholder video-placeholder">
+                        <span class="placeholder-icon">🎥</span>
+                    </div>
+                    <div class="card-overlay">
+                        <a href="micro-course.html" class="view-btn">查看详情</a>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">微课视频</h3>
+                    <p class="card-description">教育视频制作，互动式学习</p>
+                    <div class="card-tags">
+                        <span class="tag">视频制作</span>
+                        <span class="tag">教育</span>
+                        <span class="tag">互动</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 移动端应用 -->
+            <div class="portfolio-card" data-category="web">
+                <div class="card-image">
+                    <div class="image-placeholder mobile-placeholder">
+                        <span class="placeholder-icon">📱</span>
+                    </div>
+                    <div class="card-overlay">
+                        <a href="mobile-app.html" class="view-btn">查看详情</a>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">移动端应用</h3>
+                    <p class="card-description">PWA应用，原生体验</p>
+                    <div class="card-tags">
+                        <span class="tag">PWA</span>
+                        <span class="tag">响应式</span>
+                        <span class="tag">性能优化</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 数据可视化 -->
+            <div class="portfolio-card" data-category="web">
+                <div class="card-image">
+                    <div class="image-placeholder data-placeholder">
+                        <span class="placeholder-icon">📊</span>
+                    </div>
+                    <div class="card-overlay">
+                        <a href="data-viz.html" class="view-btn">查看详情</a>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">数据可视化</h3>
+                    <p class="card-description">交互式图表，实时数据展示</p>
+                    <div class="card-tags">
+                        <span class="tag">D3.js</span>
+                        <span class="tag">图表</span>
+                        <span class="tag">数据</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 快速导航 -->
+        <section class="quick-nav">
+            <div class="nav-buttons">
+                <a href="index.html" class="nav-button">
+                    <span class="nav-icon">🏠</span>
+                    <span>返回首页</span>
+                </a>
+                <a href="teaching.html" class="nav-button">
+                    <span class="nav-icon">📚</span>
+                    <span>教学设计</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- 返回顶部按钮 -->
+    <button class="back-to-top" id="backToTop">
+        <span>↑</span>
+    </button>
+
+    <script src="script.js"></script>
+    <script src="portfolio.js"></script>
+</body>
+</html>

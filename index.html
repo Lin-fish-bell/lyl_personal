@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人作品集 - 移动端优化</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span>作品集</span>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link active">首页</a>
+                <a href="portfolio.html" class="nav-link">作品集</a>
+                <a href="teaching.html" class="nav-link">教学设计</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主要内容 -->
+    <main class="main-content">
+        <!-- 首页内容 -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <div class="avatar-container">
+                    <div class="avatar">
+                        <div class="avatar-placeholder">👨‍💻</div>
+                    </div>
+                </div>
+                <h1 class="hero-title">林燕铃</h1>
+                <p class="hero-subtitle">中学信息教师 & 教育技术专业</p>
+                
+                <div class="intro-cards">
+                    <div class="intro-card">
+                        <h3>🎯 求职意向</h3>
+                        <p>中学信息教师，专注于信息技术教育与AI辅助教学</p>
+                    </div>
+                    <div class="intro-card">
+                        <h3>💡 技术专长</h3>
+                        <p>Python、C/C++、HTML5、CSS3、AI技术应用</p>
+                    </div>
+                    <div class="intro-card">
+                        <h3>📚 教育背景</h3>
+                        <p>华中师范大学教育技术学专业（公费师范生）</p>
+                    </div>
+                    <div class="intro-card">
+                        <h3>🏆 竞赛成果</h3>
+                        <p>多项国家级、省级竞赛一等奖，教学技能突出</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 技能展示 -->
+        <section class="skills-section">
+            <h2 class="section-title">技能展示</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <div class="skill-icon">🐍</div>
+                    <span>Python</span>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">💻</div>
+                    <span>C/C++</span>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">🌐</div>
+                    <span>Web开发</span>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">🤖</div>
+                    <span>AI技术</span>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">🎓</div>
+                    <span>教学设计</span>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">🎬</div>
+                    <span>视频制作</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 联系方式 -->
+        <section class="contact-section">
+            <h2 class="section-title">联系方式</h2>
+            <div class="contact-buttons">
+                <a href="tel:+8613950166613" class="contact-btn phone">
+                    <span class="btn-icon">📞</span>
+                    <span>一键拨号</span>
+                </a>
+                <a href="mailto:1625358286@qq.com" class="contact-btn email">
+                    <span class="btn-icon">✉️</span>
+                    <span>发送邮件</span>
+                </a>
+                <a href="portfolio.html" class="contact-btn portfolio">
+                    <span class="btn-icon">📁</span>
+                    <span>查看作品</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- 返回顶部按钮 -->
+    <button class="back-to-top" id="backToTop">
+        <span>↑</span>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
